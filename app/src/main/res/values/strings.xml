@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Framed</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_body">Framed uses your camera sensor for real-time AI composition coaching, manual pro controls, and live pose overlays.</string>
+    <string name="camera_permission_grant">Enable Camera</string>
+    <string name="scan_finding_shot">Finding your shot…</string>
+    <string name="scan_manual_hint">Drag on viewfinder to draw your frame</string>
+    <string name="scan_button_label">Scan</string>
+    <string name="pose_button_label">Poses</string>
+    <string name="library_title">Darkroom Roll</string>
+    <string name="library_import">Import</string>
+    <string name="library_empty_title">No Frames Yet</string>
+    <string name="library_empty_subtitle">Capture a frame with the AI coach or import a photo from your gallery to develop in the Film Lab.</string>
+    <string name="lab_tab_looks">Looks</string>
+    <string name="lab_tab_adjust">Adjust</string>
+    <string name="lab_tab_effects">Effects</string>
+    <string name="lab_tab_frames">Frames</string>
+    <string name="lab_save">Save</string>
+    <string name="lab_delete">Delete</string>
+    <string name="lab_export">Export</string>
+    <string name="lab_share">Share</string>
+    <string name="lab_export_success">Saved high-res print to DCIM/Framed</string>
+    <string name="lab_save_success">Non-destructive recipe saved</string>
+    <string name="pro_manual_title">PRO MANUAL</string>
+    <string name="pro_auto_reset">AUTO</string>
+    <string name="raw_not_supported">RAW/DNG unavailable on this sensor — using full-res JPEG</string>
+</resources>

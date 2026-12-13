@@ -1,0 +1,6 @@
+{
+  "name": "Framed",
+  "description": "AI-assisted composition coach, Pro manual camera, live pose overlays, and non-destructive film emulation lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
